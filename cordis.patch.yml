@@ -1,0 +1,3 @@
+- insert:
+    - id: audio-bitrate
+      name: 'dsh-audio-bitrate'
